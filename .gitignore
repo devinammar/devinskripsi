@@ -1,0 +1,14 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+python-service/venv/
+__pycache__/
+python-service/debug_wajah/
+python-service/log_uji_watch.csv
+.env
+.venv/
+*.pt
+rekaman/

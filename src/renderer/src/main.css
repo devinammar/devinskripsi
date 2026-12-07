@@ -1,0 +1,52 @@
+@import 'tailwindcss';
+@import '@fontsource/cabin/400.css';
+@import '@fontsource/cabin/500.css';
+@import '@fontsource/cabin/600.css';
+@import '@fontsource/cabin/700.css';
+
+@theme {
+  --color-navy: #192a56;
+  --color-navy2: #3A5DB6;
+  --color-navy3: #c4d1f3;
+  --color-black: #161616;
+  --color-white: #fcfcfc;
+  --color-red: #d64545;
+  --color-yellow1: #f2a93b;
+  --color-yellow2: #fbe0b0;
+  --color-green1: #2e9e6b;
+  --color-green2: #9de7c5;
+  --text-p: 16px;
+  --text-h1: 40px;
+  --text-h2: 24px;
+}
+
+@layer base {
+  * {
+    font-family: 'Cabin', sans-serif;
+  }
+
+  html,
+  body {
+    height: 100%;
+    line-height: 1.7; /* default: 1.5 */
+    letter-spacing: 0.02em;
+    background-color: var(--color-white);
+    /* scrollbar-gutter: stable; */
+  }
+}
+
+@media screen and (min-width: 1920px) {
+  .grid {
+    width: 1920px;
+    justify-self: center;
+  }
+}
+
+@utility btn-primary-bg {
+  --isi-kiri: #192a56;
+  --isi-kanan: #3a5db6;
+  --stroke: #192a56;
+
+  border: 4px solid var(--stroke);
+  background: linear-gradient(to right, var(--isi-kiri), var(--isi-kanan)) padding-box;
+}

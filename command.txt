@@ -1,0 +1,8 @@
+python -m venv venv = untuk bikin environment
+.\venv\Scripts\Activate.ps1 = untuk aktifkan environment
+
+http://127.0.0.1:8000/health = untuk tes status
+
+face.py = nggak ngasih arahan langkah, tapi ngasih penilaian langsung apakah posisi user sudah pas.
+
+C:\Users\Devin\AppData\Roaming\devin\sessions = log dan rekaman disimpan disini

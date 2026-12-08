@@ -1,34 +1,49 @@
-// src/main/rekaman.ts
-// Menulis rekaman webcam (potongan dari renderer) ke folder sesi yang sedang berjalan
-
 import { createWriteStream, writeFileSync, type WriteStream } from 'fs'
 import { join } from 'path'
 import { getFolderSesi } from './keputusan'
 
-let ws: WriteStream | null = null
+let aliran: WriteStream | null = null
+let folderAktif: string | null = null
+let waktuMulai: Date | null = null
 
-export function rekamSelesai(): void {
-  if (!ws) return
-  ws.end()
-  ws = null
-  console.log('[rekam] selesai')
+function tulisSesi(selesai: Date | null): void {
+  if (!folderAktif || !waktuMulai) return
+
+  const data: Record<string, string | number> = {
+    rekaman_mulai: waktuMulai.toISOString()
+  }
+  if (selesai) {
+    data.rekaman_selesai = selesai.toISOString()
+    data.durasi_detik = Math.round((selesai.getTime() - waktuMulai.getTime()) / 100) / 10
+  }
+
+  writeFileSync(join(folderAktif, 'sesi.json'), JSON.stringify(data, null, 2))
 }
 
+// dipanggil renderer setelah watch:start; folder sesi sudah dibuat oleh mulaiSesi()
 export function rekamMulai(): boolean {
-  rekamSelesai()
   const folder = getFolderSesi()
   if (!folder) return false
 
-  ws = createWriteStream(join(folder, 'rekaman.webm'))
-  // waktu mulai rekaman (UTC, sama dengan kolom waktu di log_watch.csv) untuk mencocokkan video dengan log
-  writeFileSync(
-    join(folder, 'sesi.json'),
-    JSON.stringify({ rekaman_mulai: new Date().toISOString() }, null, 2)
-  )
-  console.log('[rekam] mulai:', join(folder, 'rekaman.webm'))
+  // kalau ada rekaman sebelumnya yang belum ditutup, tutup dulu
+  if (aliran) aliran.end()
+
+  folderAktif = folder
+  waktuMulai = new Date()
+  aliran = createWriteStream(join(folder, 'rekaman.webm'))
+  tulisSesi(null)
   return true
 }
 
 export function rekamChunk(data: ArrayBuffer): void {
-  ws?.write(Buffer.from(data))
+  aliran?.write(Buffer.from(data))
+}
+
+export function rekamSelesai(): void {
+  if (!aliran) return
+  aliran.end()
+  aliran = null
+  tulisSesi(new Date())
+  folderAktif = null
+  waktuMulai = null
 }

@@ -38,6 +38,7 @@ MIN_FACE_CONF = 0.0
 JARAK_MAKS = 0.68
 JARAK_MODE = "min"
 
+print(f"[watch] model YOLO: {YOLO_MODEL}", flush=True)
 
 # =========================================================
 # VARIABEL GLOBAL

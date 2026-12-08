@@ -1,5 +1,7 @@
 // ini yg ada fitur nunggu biar python selesai loading dulu sblm bisa dimulai mode pengawasan (biar ga eror krna udh keduluan mulai padahal python masih loading)
 
+// ini ipc.ts
+
 import { BrowserWindow, Menu, dialog, ipcMain } from 'electron'
 import { writeFile } from 'fs/promises'
 import { waitPythonReady } from './python'
@@ -10,7 +12,7 @@ import {
   hasEnrollment,
   resetEnrollment
 } from './enrollment'
-import { getServerInfo, sendAlert, setStatVideoHandler } from './server'
+import { getServerInfo, setStatVideoHandler } from './server'
 import { catatStatVideo, mulaiSesi, putuskan, resetKeputusan } from './keputusan'
 import { setAlarm } from './alarm'
 import { rekamChunk, rekamMulai, rekamSelesai } from './rekaman'
@@ -141,8 +143,6 @@ export function registerIpc(): void {
   ipcMain.handle('rekam:selesai', () => {
     rekamSelesai()
   })
-  // SEMENTARA: tombol tes notifikasi ke HP
-  ipcMain.handle('alert:test', () => sendAlert('Tes notifikasi'))
 }
 
 // _________________________________________________________________________

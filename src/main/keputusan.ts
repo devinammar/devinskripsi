@@ -9,8 +9,8 @@ import { join } from 'path'
 import { sendAlert } from './server'
 
 // ===== PARAMETER (catat di Bab 3 / Bab 4) =====
-const KONFIRMASI_N = 3 // ASING harus muncul berturut-turut sebanyak ini sebelum notifikasi
-const BLUR_MIN = 30 // wajah dengan ketajaman di bawah ini tidak dinilai (0 = nonaktif)
+const KONFIRMASI_N = 1 // ASING harus muncul berturut-turut sebanyak ini sebelum notifikasi
+const BLUR_MIN = 0 // wajah dengan ketajaman di bawah ini tidak dinilai (0 = nonaktif)
 const KEDALUWARSA_MS = 5_000 // rangkaian ASING dianggap putus kalau tidak ada ASING baru selama ini
 const JEDA_ALERT_MS = 10_000 // jeda minimal antar notifikasi
 const PESAN_ALERT = 'Terdapat orang yang bukan pemilik perangkat'

@@ -3,6 +3,6 @@ python -m venv venv = untuk bikin environment
 
 http://127.0.0.1:8000/health = untuk tes status
 
-face.py = nggak ngasih arahan langkah, tapi ngasih penilaian langsung apakah posisi user sudah pas.
+face.py = nggak ngasih arahan langkah, tapi ngasih penilaian langsung apakah posisi user sudah pas (utk fitur arafan)
 
 C:\Users\Devin\AppData\Roaming\devin\sessions = log dan rekaman disimpan disini

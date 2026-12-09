@@ -2,6 +2,7 @@ import { useNavigate } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { Button1 } from '@renderer/components/button1'
 import { Button2 } from '@renderer/components/button2'
+import { Notification } from '@renderer/components/notification'
 import { Areacamera } from '@renderer/components/areacamera'
 import { Status } from '@renderer/components/status'
 import { useWebRTC } from '@renderer/hooks/useWebRTC'
@@ -65,11 +66,11 @@ export function Area1() {
         {!started && (
           <div className="relative">
             {showWarning && !connected && (
-              <p className="absolute bottom-full left-1/2 mb-4 -translate-x-1/2 whitespace-nowrap rounded-lg bg-white px-6 py-3 text-center text-p text-black">
+              <Notification className="absolute bottom-full left-1/2 mb-4 -translate-x-1/2 whitespace-nowrap">
                 Mode pengawasan belum bisa dimulai, belum ada perangkat yang tersambung
-              </p>
+              </Notification>
             )}
-            <Button1 variant="primary" onClick={handleStart}>
+            <Button1 variant="glass" onClick={handleStart}>
               Mulai Mode Pengawasan
             </Button1>
           </div>
@@ -78,11 +79,11 @@ export function Area1() {
 
       <div className="mt-10 flex items-start gap-6">
         {started ? (
-          <Button1 variant="primary" onClick={handleStop}>
+          <Button1 variant="glass" onClick={handleStop}>
             Hentikan Mode Pengawasan
           </Button1>
         ) : (
-          <Button2 variant="primary" onClick={() => navigate('/')}>
+          <Button2 variant="glass" onClick={() => navigate('/')}>
             Kembali ke beranda
           </Button2>
         )}

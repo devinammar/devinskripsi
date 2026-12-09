@@ -19,7 +19,7 @@ export function MobileVideo({ stream, onClick }: MobileVideoProps) {
   return (
     <div
       onClick={onClick}
-      className="relative flex h-full w-full items-center justify-center bg-[#4f4f4f]"
+      className="relative flex h-full w-full items-center justify-center bg-[#232323]"
     >
       <video
         ref={ref}

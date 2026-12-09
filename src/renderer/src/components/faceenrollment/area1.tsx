@@ -113,7 +113,7 @@ export function Area1() {
 
         <div className="flex w-fit flex-col items-center gap-6">
           <Bigboxenrollment videoRef={videoRef} />
-          <Button1 variant="primary" onClick={handleCapture} disabled={done || menyimpan}>
+          <Button1 variant="glass" onClick={handleCapture} disabled={done || menyimpan}>
             Ambil Gambar
           </Button1>
           <Button1

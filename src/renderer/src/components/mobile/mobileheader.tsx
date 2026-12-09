@@ -1,3 +1,6 @@
+
+// ___________________________________________________________________________
+
 import titikTiga from '@renderer/assets/icons/titiktiga.png'
 
 interface MobileHeaderProps {

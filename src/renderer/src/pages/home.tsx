@@ -7,19 +7,17 @@ export const Home = () => {
       <Gradient
         className="fixed inset-0 -z-10"
         colors={[
-          '#C4D1F3',
           '#0C183D',
-          '#FCFCFC',
+          '#799bf0',
           '#0C183D',
-          '#C4D1F3',
           '#0C183D',
-          '#FCFCFC',
-          '#C4D1F3'
+          '#799bf0',
+          '#0C183D'
         ]}
         contrast={0}
         intensity={2}
         scale={0.3}
-        opacity={0.7}
+        opacity={1.0}
       />
       <Area1 />
     </div>

@@ -93,7 +93,7 @@ export function Area1() {
       <div className="relative flex justify-center">
         <h1 className="mt-5 mb-15 text-center text-h1 font-medium text-black">Face Enrollment</h1>
         <Button3
-          variant="primary"
+          variant="glass1"
           className="absolute right-0 mt-5 mr-5"
           onClick={() => navigate('/')}
         >
@@ -113,12 +113,12 @@ export function Area1() {
 
         <div className="flex w-fit flex-col items-center gap-6">
           <Bigboxenrollment videoRef={videoRef} />
-          <Button1 variant="glass" onClick={handleCapture} disabled={done || menyimpan}>
+          <Button1 variant="glass1" onClick={handleCapture} disabled={done || menyimpan}>
             Ambil Gambar
           </Button1>
           <Button1
-            variant="secondary"
-            className="bg-navy3 hover:bg-navy2 hover:text-white"
+            variant="glass3"
+            className=""
             onClick={handleReset}
             disabled={menyimpan}
           >

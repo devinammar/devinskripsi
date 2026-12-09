@@ -70,7 +70,7 @@ export function Area1() {
                 Mode pengawasan belum bisa dimulai, belum ada perangkat yang tersambung
               </Notification>
             )}
-            <Button1 variant="glass" onClick={handleStart}>
+            <Button1 variant="glass1" onClick={handleStart}>
               Mulai Mode Pengawasan
             </Button1>
           </div>
@@ -79,7 +79,7 @@ export function Area1() {
 
       <div className="mt-10 flex items-start gap-6">
         {started ? (
-          <Button1 variant="glass" onClick={handleStop}>
+          <Button1 variant="glass1" onClick={handleStop}>
             Hentikan Mode Pengawasan
           </Button1>
         ) : (

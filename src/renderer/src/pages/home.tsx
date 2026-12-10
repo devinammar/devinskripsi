@@ -8,11 +8,12 @@ export const Home = () => {
         className="fixed inset-0 -z-10"
         colors={[
           '#0C183D',
-          '#799bf0',
+          '#7f8eb4',
           '#0C183D',
           '#0C183D',
-          '#799bf0',
-          '#0C183D'
+          '#7f8eb4',
+          '#0C183D',
+          '#e6e7ec'
         ]}
         contrast={0}
         intensity={2}

@@ -84,7 +84,7 @@ export function Area1() {
   const teksArahan = menyimpan
     ? 'Menyimpan face enrollment...'
     : done
-      ? 'Face enrollment sudah tersimpan. Tekan Reset kalau mau mengulang.'
+      ? 'Face enrollment sudah tersimpan. Tekan "Reset" jika ingin mengulang pengambilan gambar'
       : STEPS[photos.length]
 
   return (
@@ -95,6 +95,7 @@ export function Area1() {
         <Button3
           variant="glass1"
           className="absolute right-0 mt-5 mr-5"
+          tebal={2}
           onClick={() => navigate('/')}
         >
           <img src={faceIcon} alt="" className="h-6 w-6" />
@@ -103,7 +104,7 @@ export function Area1() {
 
       {/* teks arahan + pesan: di atas bigbox. mb-6 = jarak ke bigbox */}
       <div className="mb-5 flex flex-col items-center">
-        <p className="max-w-150 text-center text-p text-navy">{teksArahan}</p>
+        <p className="max-w-140 text-center text-p text-navy">{teksArahan}</p>
         <p className="max-w-150 text-center text-p text-black">{pesan}</p>
       </div>
 
@@ -126,7 +127,7 @@ export function Area1() {
           </Button1>
         </div>
 
-        <div className="flex flex-1 items-start justify-start">
+        <div className="flex flex-1 items-start justify-start mb-20">
           <div className="flex flex-col gap-8">
             {[0, 1, 2].map((i) => (
               <Smallboxenrollment

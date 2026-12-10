@@ -1,9 +1,19 @@
-import type { ButtonHTMLAttributes } from 'react'
+import type { ButtonHTMLAttributes, CSSProperties } from 'react'
 
 type Variant = 'primary' | 'secondary' | 'glass1' | 'glass2'
 
+// warna outline per sudut tombol
+export type Sudut = {
+  kiriAtas: string
+  kananAtas: string
+  kananBawah: string
+  kiriBawah: string
+}
+
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: Variant
+  sudut?: Partial<Sudut> // timpa warna outline per sudut (hanya untuk glass1 dan glass2)
+  tebal?: number // tebal outline dalam px (bawaan 2)
 }
 
 const base =
@@ -11,18 +21,18 @@ const base =
   'rounded-[8px] text-p flex items-center justify-center ' +
   'transition duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed'
 
-// glassmorphism navy: kotak kaca biru tua, kilau di kiri atas, tepi putih tipis, bayangan biru lembut
+// glassmorphism navy: kotak kaca biru tua, kilau di kiri atas, bayangan biru lembut
 const glass1 =
-  'overflow-hidden border border-white/40 text-white backdrop-blur-md ' +
+  'overflow-hidden text-white backdrop-blur-md ' +
   'bg-[image:radial-gradient(110%_90%_at_10%_0%,rgba(255,255,255,0.32),transparent_55%),linear-gradient(145deg,rgba(60,82,150,0.80)_0%,rgba(44,66,138,0.92)_60%,rgba(36,58,128,0.96)_100%)] ' +
   'shadow-[0_10px_22px_-8px_rgba(25,42,86,0.5),inset_0_1px_0_rgba(255,255,255,0.55),inset_0_-8px_14px_-8px_rgba(255,255,255,0.14)] ' +
   'hover:brightness-125'
 
-// glassmorphism putih: kotak kaca susu terang, tepi putih dengan semburat biru, ikon biru navy
+// glassmorphism putih: kotak kaca susu terang, ikon biru navy
 const glass2 =
-  'overflow-hidden border border-white/80 text-navy backdrop-blur-md ' +
+  'overflow-hidden text-navy backdrop-blur-md ' +
   'bg-[image:radial-gradient(110%_90%_at_10%_0%,rgba(255,255,255,0.75),transparent_55%),linear-gradient(145deg,rgba(255,255,255,0.92)_0%,rgba(230,238,249,0.86)_60%,rgba(216,229,246,0.88)_100%)] ' +
-  'shadow-[0_10px_22px_-8px_rgba(70,100,160,0.45),0_0_0_1px_rgba(150,185,230,0.35),inset_0_1px_0_rgba(255,255,255,0.95)] ' +
+  'shadow-[0_10px_22px_-8px_rgba(70,100,160,0.45),inset_0_1px_0_rgba(255,255,255,0.95)] ' +
   'hover:brightness-95'
 
 const variants: Record<Variant, string> = {
@@ -32,14 +42,77 @@ const variants: Record<Variant, string> = {
   glass2
 }
 
+// warna outline bawaan tiap variant glass (ubah di sini, atau timpa lewat prop `sudut`)
+const SUDUT_BAWAAN: Partial<Record<Variant, Sudut>> = {
+  glass1: {
+    kiriAtas: '#F7FAFF',
+    kananAtas: '#7480A8',
+    kananBawah: '#848EAA',
+    kiriBawah: '#4F5D8C'
+  },
+  glass2: {
+    kiriAtas: '#FDFEFF',
+    kananAtas: '#B8D3F0',
+    kananBawah: '#EFF4F7',
+    kiriBawah: '#B6D1F0'
+  }
+}
+
+const LEBAR_SISI = 10 // lebar strip kiri/kanan (px), kira-kira sebesar radius sudut
+
+// cincin outline: 4 gradien sisi (atas, bawah, kiri, kanan) yang di-mask jadi garis tipis
+function gayaCincin(s: Sudut, tebal: number): CSSProperties {
+  const mask = 'linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)'
+  return {
+    padding: tebal,
+    backgroundImage: [
+      `linear-gradient(to bottom, ${s.kiriAtas}, ${s.kiriBawah})`,
+      `linear-gradient(to bottom, ${s.kananAtas}, ${s.kananBawah})`,
+      `linear-gradient(to right, ${s.kiriAtas}, ${s.kananAtas})`,
+      `linear-gradient(to right, ${s.kiriBawah}, ${s.kananBawah})`
+    ].join(','),
+    backgroundSize: `${LEBAR_SISI}px 100%, ${LEBAR_SISI}px 100%, 100% 50%, 100% 50%`,
+    backgroundPosition: 'left top, right top, left top, left bottom',
+    backgroundRepeat: 'no-repeat',
+    backgroundOrigin: 'border-box',
+    WebkitMask: mask,
+    mask,
+    WebkitMaskComposite: 'xor',
+    maskComposite: 'exclude'
+  }
+}
+
 export const Button3 = ({
   variant = 'primary',
+  sudut,
+  tebal = 2,
   className = '',
   type = 'button',
   children,
   ...props
-}: ButtonProps) => (
-  <button type={type} className={`${base} ${variants[variant]} ${className}`} {...props}>
-    {children}
-  </button>
-)
+}: ButtonProps) => {
+  const bawaan = SUDUT_BAWAAN[variant]
+  const warna = bawaan ? { ...bawaan, ...sudut } : null
+
+  // cincin butuh tombol sebagai acuan posisi; jangan timpa kalau pemanggil sudah mengatur posisi sendiri
+  // (penting: tombol ini dipakai dengan className="absolute right-0 ...")
+  const posisiSendiri = /(^|\s)(absolute|fixed|sticky|relative)(\s|$)/.test(className)
+  const posisi = warna && !posisiSendiri ? 'relative' : ''
+
+  return (
+    <button
+      type={type}
+      className={`${posisi} ${base} ${variants[variant]} ${className}`}
+      {...props}
+    >
+      {warna && (
+        <span
+          aria-hidden
+          className="pointer-events-none absolute inset-0 rounded-[inherit]"
+          style={gayaCincin(warna, tebal)}
+        />
+      )}
+      {children}
+    </button>
+  )
+}

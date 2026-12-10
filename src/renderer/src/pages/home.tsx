@@ -6,15 +6,7 @@ export const Home = () => {
     <div className="relative isolate">
       <Gradient
         className="fixed inset-0 -z-10"
-        colors={[
-          '#BFCAE9',
-          '#142456',
-          '#142456',
-          '#BFCAE9',
-          '#142456',
-          '#142456',
-          '#BFCAE9'
-        ]}
+        colors={['#BFCAE9', '#142456', '#142456', '#BFCAE9', '#142456', '#142456', '#BFCAE9']}
         contrast={0}
         intensity={2}
         scale={0.5}

@@ -17,7 +17,7 @@ export const Home = () => {
         ]}
         contrast={0}
         intensity={2}
-        scale={0.3}
+        scale={0.5}
         opacity={1.0}
       />
       <Area1 />

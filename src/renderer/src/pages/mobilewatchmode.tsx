@@ -35,7 +35,7 @@ export function Mobilewatchmode() {
         <div className="pointer-events-none absolute inset-0">
           {!hp.tersambung && !hp.sesiBerakhir && (
             <div className="pointer-events-auto absolute inset-x-0 top-1/2 flex -translate-y-1/2 justify-center">
-              <Button1 variant="glass1" onClick={hp.sambungkan}>
+              <Button1 variant="glass1" tebal={2} onClick={hp.sambungkan}>
                 Sambungkan
               </Button1>
             </div>

@@ -26,14 +26,16 @@ const glass1 =
   'overflow-hidden text-white backdrop-blur-md ' +
   'bg-[image:radial-gradient(110%_90%_at_10%_0%,rgba(255,255,255,0.32),transparent_55%),linear-gradient(145deg,rgba(60,82,150,0.80)_0%,rgba(44,66,138,0.92)_60%,rgba(36,58,128,0.96)_100%)] ' +
   'shadow-[0_10px_22px_-8px_rgba(25,42,86,0.5),inset_0_1px_0_rgba(255,255,255,0.55),inset_0_-8px_14px_-8px_rgba(255,255,255,0.14)] ' +
-  'hover:brightness-125'
+  'hover:shadow-[0_0_12px_2px_rgba(63,113,200,0.28),0_0_30px_6px_rgba(63,113,200,0.14),inset_0_1px_0_rgba(255,255,255,0.55),inset_0_-8px_14px_-8px_rgba(255,255,255,0.14)] ' +
+  'hover:brightness-102'
 
 // glassmorphism putih: kotak kaca susu terang, ikon biru navy
 const glass2 =
   'overflow-hidden text-navy backdrop-blur-md ' +
   'bg-[image:radial-gradient(110%_90%_at_10%_0%,rgba(255,255,255,0.75),transparent_55%),linear-gradient(145deg,rgba(255,255,255,0.92)_0%,rgba(230,238,249,0.86)_60%,rgba(216,229,246,0.88)_100%)] ' +
   'shadow-[0_10px_22px_-8px_rgba(70,100,160,0.45),inset_0_1px_0_rgba(255,255,255,0.95)] ' +
-  'hover:brightness-95'
+  'hover:shadow-[0_0_12px_2px_rgba(24,188,214,0.28),0_0_30px_6px_rgba(24,188,214,0.14),inset_0_1px_0_rgba(255,255,255,0.95)] ' +
+  'hover:brightness-102'
 
 const variants: Record<Variant, string> = {
   primary: 'btn-primary-bg text-navy hover:brightness-110', // dgn gradient + outline

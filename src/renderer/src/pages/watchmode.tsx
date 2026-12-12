@@ -1,9 +1,10 @@
 import { Area1 } from '../components/watchmode/area1'
+import Pixelgradientsoft from '@renderer/components/pixelgradientsoft';
 
 export const Watchmode = () => {
   return (
-    <div className="relative">
+    <Pixelgradientsoft className="relative" intensitas={0.8}>
       <Area1 />
-    </div>
+    </Pixelgradientsoft>
   )
 }

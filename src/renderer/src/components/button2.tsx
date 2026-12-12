@@ -26,7 +26,8 @@ const glass =
   'font-medium text-navy2 backdrop-blur-md ' +
   'bg-[image:linear-gradient(180deg,rgba(214,226,252,0.88)_0%,rgba(198,212,247,0.78)_100%)] ' +
   'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.35),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
-  'hover:brightness-95'
+  'hover:shadow-[0_0_12px_5px_rgba(122,176,220,0.28),0_0_30px_12px_rgba(122,176,220,0.14),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
+  'hover:brightness-102'
 
 const variants: Record<Variant, string> = {
   primary: 'bg-navy3 text-navy hover:bg-navy hover:text-white', // dgn gradient + outline

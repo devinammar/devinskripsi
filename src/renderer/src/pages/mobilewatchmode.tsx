@@ -17,6 +17,7 @@ export function Mobilewatchmode() {
         <MobileHeader
           tersambung={hp.tersambung}
           onMenu={() => hp.tersambung && setMenuTerbuka((m) => !m)}
+          tebal={3}
         />
         {menuTerbuka && hp.tersambung && (
           <AlarmMenu nyala={hp.alarmNyala} onToggle={hp.toggleAlarm} />

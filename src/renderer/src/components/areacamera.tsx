@@ -16,7 +16,7 @@ export function Areacamera({
   }, [stream, onStream])
 
   return (
-    <div className="relative h-165 w-full overflow-hidden bg-black">
+    <div className="relative h-165 w-full rounded-xl overflow-hidden bg-black">
       <video ref={videoRef} autoPlay playsInline muted className="h-full w-full object-cover" />
 
       {/* overlay di tengah: tombol "Mulai Mode Pengawasan" + pesan peringatan */}

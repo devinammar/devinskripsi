@@ -7,7 +7,7 @@ export function Smallboxenrollment({
 }) {
   return (
     <div
-      className="aspect-square w-48 overflow-hidden bg-gray-200"
+      className="aspect-square w-48 overflow-hidden rounded-xl bg-gray-200"
       onContextMenu={
         image
           ? (e) => {

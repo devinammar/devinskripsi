@@ -26,7 +26,7 @@ import type { RefObject } from 'react'
 
 export function Bigboxenrollment({ videoRef }: { videoRef: RefObject<HTMLVideoElement | null> }) {
   return (
-    <div className="aspect-video w-150 overflow-hidden bg-black">
+    <div className="aspect-video w-150 overflow-hidden rounded-xl bg-black">
       <video ref={videoRef} autoPlay playsInline muted className="h-full w-full object-cover" />
     </div>
   )

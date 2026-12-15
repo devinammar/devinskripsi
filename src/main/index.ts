@@ -1,7 +1,7 @@
 import { app, shell, BrowserWindow, ipcMain } from 'electron'
 import { join } from 'path'
 import { electronApp, optimizer, is } from '@electron-toolkit/utils'
-import icon from '../../resources/icon.png?asset'
+import icon from '../renderer/src/assets/icon.png?asset'
 import { startPython, stopPython } from './python'
 import { registerIpc } from './ipc' // <-- BARU 2
 import { startServer, stopServer } from './server'
@@ -13,12 +13,16 @@ function createWindow(): void {
     height: 670,
     show: false,
     autoHideMenuBar: true,
-    ...(process.platform === 'linux' ? { icon } : {}),
+    icon, // icon bulat putih (title bar + taskbar)
+    title: ' ', // kosongkan tulisan "devin" di title bar
     webPreferences: {
       preload: join(__dirname, '../preload/index.js'),
       sandbox: false
     }
   })
+
+  // Cegah halaman menimpa judul window
+  mainWindow.on('page-title-updated', (e) => e.preventDefault())
 
   mainWindow.on('ready-to-show', () => {
     mainWindow.show()

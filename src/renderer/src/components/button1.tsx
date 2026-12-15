@@ -41,7 +41,7 @@ const glass2 =
   'overflow-hidden text-[#233972] backdrop-blur-lg backdrop-saturate-150 ' +
   'bg-[image:radial-gradient(120%_90%_at_10%_0%,rgba(255,255,255,0.8),transparent_55%),linear-gradient(135deg,rgba(255,255,255,0.75)_0%,rgba(232,239,249,0.85)_55%,rgba(220,231,246,0.78)_100%)] ' +
   'shadow-[0_14px_30px_-12px_rgba(70,100,160,0.42),inset_0_1px_0_rgba(255,255,255,0.95),inset_0_-8px_14px_-8px_rgba(150,185,230,0.25)] ' +
-  'hover:shadow-[0_0_12px_5px_rgba(122,176,220,0.28),0_0_30px_12px_rgba(122,176,220,0.14),inset_0_1px_0_rgba(255,255,255,0.95),inset_0_-8px_14px_-8px_rgba(150,185,230,0.25)] '
+  'hover:shadow-none '
 
 // glassmorphism biru muda
 const glass3 =
@@ -49,7 +49,8 @@ const glass3 =
   'bg-navy3 ' +
   // 'bg-[image:linear-gradient(180deg,rgba(214,226,252,0.98)_0%,rgba(198,212,247,0.88)_100%)] ' +
   'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.35),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
-  'hover:shadow-[0_0_12px_5px_rgba(122,176,220,0.28),0_0_30px_12px_rgba(122,176,220,0.14),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
+  // 'hover:shadow-[0_0_12px_5px_rgba(122,176,220,0.28),0_0_30px_12px_rgba(122,176,220,0.14),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
+  'hover:shadow-none ' +
   'hover:brightness-102'
 
 const variants: Record<Variant, string> = {

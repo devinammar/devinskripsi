@@ -6,3 +6,6 @@ http://127.0.0.1:8000/health = untuk tes status
 face.py = nggak ngasih arahan langkah, tapi ngasih penilaian langsung apakah posisi user sudah pas (utk fitur arafan)
 
 C:\Users\Devin\AppData\Roaming\devin\sessions = log dan rekaman disimpan disini
+
+kode yang diubah agar sesuai dengan konsep cosine similarity (berdasarkan kemiripian dengan face enrollment) :
+watch.py, tes_watch_api.py, keputusan.ts, watchdebug.tsx, watchoverlay.tsx, useWatch.ts, src/preload/index.d.ts

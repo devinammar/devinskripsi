@@ -84,7 +84,7 @@ export function Area1() {
 
       <div className="mt-10 flex items-start gap-6">
         {started ? (
-          <Button1 variant="glass1" tebal={2} onClick={handleStop}>
+          <Button1 variant="glass1" tebal={2} className="hover:!shadow-none" onClick={handleStop}>
             Hentikan Mode Pengawasan
           </Button1>
         ) : (

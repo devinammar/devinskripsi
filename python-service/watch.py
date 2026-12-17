@@ -495,7 +495,7 @@ JAUH_CONF = 0.80
 # menggugurkan wajah. Samakan perilakunya dengan test_watch.py.
 MIN_FACE_CONF = 0.0
 
-JARAK_MAKS = 0.40 # Defaultnya dari arcface 0.68 (perlu dicoba diangka 0.3 dan 0.4) -- ini cosine treshold
+JARAK_MAKS = 0.55 # Defaultnya dari arcface 0.68 (perlu dicoba diangka 0.3 dan 0.4) -- ini cosine treshold
 JARAK_MODE = "min"
 
 print(f"[watch] model YOLO: {YOLO_MODEL}", flush=True)

@@ -23,7 +23,7 @@ const base =
 
 // glassmorphism biru muda: kaca tembus pandang, bayangan biru lembut
 const glass =
-  'font-medium text-navy2 backdrop-blur-md ' +
+  'font-medium text-[#355093] backdrop-blur-md ' +
   'bg-navy3 ' +
   // 'bg-[image:linear-gradient(180deg,rgba(214,226,252,0.98)_0%,rgba(198,212,247,0.88)_100%)] ' 
   'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.33),inset_0_1px_0_rgba(255,255,255,0.75)] ' +

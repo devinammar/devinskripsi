@@ -48,7 +48,7 @@ const glass2 =
 
 // glassmorphism biru muda
 const glass3 =
-  'text-[#243f8a] backdrop-blur-md ' +
+  'text-[#355093] backdrop-blur-md ' +
   'bg-navy3 ' +
   // 'bg-[image:linear-gradient(180deg,rgba(214,226,252,0.98)_0%,rgba(198,212,247,0.88)_100%)] ' +
   'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.35),inset_0_1px_0_rgba(255,255,255,0.75)] ' +

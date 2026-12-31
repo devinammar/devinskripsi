@@ -63,7 +63,7 @@ export function Area1() {
           throw new Error('layanan pengenalan wajah belum siap')
         }
         await window.api.saveEnrollment(baru)
-        setPesan('Face enrollment berhasil disimpan')
+        setPesan('')
       } catch (e) {
         const detail = e instanceof Error ? e.message : 'kesalahan tidak diketahui'
         const bersih = detail.replace(/^Error invoking remote method '[^']+': (Error: )?/, '')
@@ -84,7 +84,7 @@ export function Area1() {
   const teksArahan = menyimpan
     ? 'Menyimpan face enrollment...'
     : done
-      ? 'Face enrollment sudah tersimpan. Tekan "Reset" jika ingin mengulang pengambilan gambar'
+      ? 'Face enrollment berhasil tersimpan. Tekan "Reset" jika ingin mengulang pengambilan gambar'
       : STEPS[photos.length]
 
   return (

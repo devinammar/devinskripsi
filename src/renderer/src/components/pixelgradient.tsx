@@ -35,10 +35,10 @@ const hex = (h: string): [number, number, number] => {
 
 const BASE = "#070b1f";
 const BLOBS: Blob[] = [
-  { color: hex("#2ECC71"), opacity: 0.75, cx: 0.35, cy: 0.3, ax: 0.2, ay: 0.15, sx: 0.5, sy: 0.4, px: 0, py: 1, r: 0.42 }, // hijau
-  { color: hex("#18BCD6"), opacity: 0.75, cx: 0.55, cy: 0.5, ax: 0.18, ay: 0.2, sx: 0.35, sy: 0.55, px: 2, py: 0.5, r: 0.34 }, // cyan
-  { color: hex("#2962FF"), opacity: 0.75, cx: 0.45, cy: 0.75, ax: 0.25, ay: 0.12, sx: 0.45, sy: 0.3, px: 4, py: 2, r: 0.38 }, // biru
-  { color: hex("#22C55E"), opacity: 0.75, cx: 0.85, cy: 0.9, ax: 0.1, ay: 0.1, sx: 0.3, sy: 0.4, px: 1, py: 3, r: 0.3 }, // hijau pojok
+  { color: hex("#192a56"), opacity: 0.75, cx: 0.35, cy: 0.3, ax: 0.2, ay: 0.15, sx: 0.5, sy: 0.4, px: 0, py: 1, r: 0.42 }, // hijau
+  { color: hex("#192a56"), opacity: 0.75, cx: 0.55, cy: 0.5, ax: 0.18, ay: 0.2, sx: 0.35, sy: 0.55, px: 2, py: 0.5, r: 0.34 }, // cyan
+  { color: hex("#192a56"), opacity: 0.75, cx: 0.45, cy: 0.75, ax: 0.25, ay: 0.12, sx: 0.45, sy: 0.3, px: 4, py: 2, r: 0.38 }, // biru
+  { color: hex("#192a56"), opacity: 0.75, cx: 0.85, cy: 0.9, ax: 0.1, ay: 0.1, sx: 0.3, sy: 0.4, px: 1, py: 3, r: 0.3 }, // hijau pojok
 ];
 
 const NOISE =

@@ -1,5 +1,6 @@
 python -m venv venv = untuk bikin environment
 .\venv\Scripts\Activate.ps1 = untuk aktifkan environment
+deactivate = utk keluar dari environment
 
 http://127.0.0.1:8000/health = untuk tes status
 

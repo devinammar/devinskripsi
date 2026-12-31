@@ -26,8 +26,10 @@ const glass1 =
   'overflow-hidden text-white backdrop-blur-lg backdrop-saturate-150 ' +
   'bg-[image:radial-gradient(120%_90%_at_8%_0%,rgba(255,255,255,0.30),transparent_55%),linear-gradient(135deg,rgba(25,42,86,0.64)_0%,rgba(38,62,132,0.78)_55%,rgba(30,52,116,0.84)_100%)] ' +
   'shadow-[0_14px_30px_-10px_rgba(25,42,86,0.45),inset_0_1px_0_rgba(255,255,255,0.5),inset_0_-10px_18px_-10px_rgba(255,255,255,0.14)] ' +
-  'hover:shadow-[0_0_12px_5px_rgba(63,113,200,0.28),0_0_30px_12px_rgba(63,113,200,0.14),inset_0_1px_0_rgba(255,255,255,0.5),inset_0_-10px_18px_-10px_rgba(255,255,255,0.14)] ' +
-  'hover:brightness-102'
+  // 'hover:shadow-[0_0_12px_5px_rgba(63,113,200,0.28),0_0_30px_12px_rgba(63,113,200,0.14),inset_0_1px_0_rgba(255,255,255,0.5),inset_0_-10px_18px_-10px_rgba(255,255,255,0.14)] ' +
+  'hover:brightness-108' +
+  'hover:shadow-none '
+
 
   // glassmorphism putih
 // const glass2 =
@@ -41,7 +43,8 @@ const glass2 =
   'overflow-hidden text-[#233972] backdrop-blur-lg backdrop-saturate-150 ' +
   'bg-[image:radial-gradient(120%_90%_at_10%_0%,rgba(255,255,255,0.8),transparent_55%),linear-gradient(135deg,rgba(255,255,255,0.75)_0%,rgba(232,239,249,0.85)_55%,rgba(220,231,246,0.78)_100%)] ' +
   'shadow-[0_14px_30px_-12px_rgba(70,100,160,0.42),inset_0_1px_0_rgba(255,255,255,0.95),inset_0_-8px_14px_-8px_rgba(150,185,230,0.25)] ' +
-  'hover:shadow-none '
+  'hover:shadow-none ' +
+  'hover:brightness-110'
 
 // glassmorphism biru muda
 const glass3 =
@@ -64,10 +67,10 @@ const variants: Record<Variant, string> = {
 // warna outline bawaan tiap variant glass (ubah di sini, atau timpa lewat prop `sudut`)
 const SUDUT_BAWAAN: Partial<Record<Variant, Sudut>> = {
   glass1: {
-    kiriAtas: '#F6F6FB',
-    kananAtas: '#6F7C9E',
-    kananBawah: '#7582A6',
-    kiriBawah: '#808CAC'
+    kiriAtas: '#bdc4d7',
+    kananAtas: '#7480A8',
+    kananBawah: '#bdc4d7',
+    kiriBawah: '#4F5D8C'
   },
   glass2: {
     kiriAtas: '#FFFFFF',

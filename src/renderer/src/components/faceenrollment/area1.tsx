@@ -5,7 +5,7 @@ import { Button1 } from '@renderer/components/button1'
 import { Button3 } from '@renderer/components/button3'
 import { Bigboxenrollment } from '@renderer/components/bigboxenrollment'
 import { Smallboxenrollment } from '@renderer/components/smallboxenrollment'
-import faceIcon from '@renderer/assets/icons/faceicon.png'
+import HomeIcon from '@renderer/assets/icons/homeicon.png'
 
 const STEPS = [
   'Foto 1 dari 3: Wajah menghadap lurus ke depan',
@@ -98,7 +98,7 @@ export function Area1() {
           tebal={2}
           onClick={() => navigate('/')}
         >
-          <img src={faceIcon} alt="" className="h-6 w-6" />
+          <img src={HomeIcon} alt="" className="h-6 w-6" />
         </Button3>
       </div>
 

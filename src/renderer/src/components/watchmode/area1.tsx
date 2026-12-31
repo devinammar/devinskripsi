@@ -88,7 +88,7 @@ export function Area1() {
             Hentikan Mode Pengawasan
           </Button1>
         ) : (
-          <Button2 variant="glass" tebal={2} onClick={() => navigate('/')}>
+          <Button2 variant="glass" tebal={3} onClick={() => navigate('/')}>
             Kembali ke beranda
           </Button2>
         )}

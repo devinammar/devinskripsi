@@ -21,7 +21,7 @@ const base =
   'rounded-[12px] text-p font-medium flex items-center justify-center ' +
   'transition duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed'
 
-// glassmorphism navy
+// glassmorphism primary
 // const glass1 =
 //   'overflow-hidden text-white backdrop-blur-lg backdrop-saturate-150 ' +
 //   'bg-[image:radial-gradient(120%_90%_at_8%_0%,rgba(255,255,255,0.30),transparent_55%),linear-gradient(135deg,rgba(25,42,86,0.64)_0%,rgba(38,62,132,0.78)_55%,rgba(30,52,116,0.84)_100%)] ' +
@@ -30,13 +30,10 @@ const base =
 //   'hover:brightness-108' +
 //   'hover:shadow-none '
 
-  const glass1 =
-  'overflow-hidden text-white backdrop-blur-lg backdrop-saturate-150 bg-[#fcfcfc] ' +
-  'bg-[image:radial-gradient(120%_90%_at_8%_0%,rgba(255,255,255,0.30),transparent_55%),linear-gradient(135deg,rgba(25,42,86,0.64)_0%,rgba(38,62,132,0.78)_55%,rgba(30,52,116,0.84)_100%)] ' +
-  'shadow-[0_14px_30px_-10px_rgba(25,42,86,0.45),inset_0_1px_0_rgba(255,255,255,0.5),inset_0_-10px_18px_-10px_rgba(255,255,255,0.14)] ' +
-  // 'hover:shadow-[0_0_12px_5px_rgba(63,113,200,0.28),0_0_30px_12px_rgba(63,113,200,0.14),inset_0_1px_0_rgba(255,255,255,0.5),inset_0_-10px_18px_-10px_rgba(255,255,255,0.14)] ' +
-  'hover:brightness-108'
-
+const glass1 =
+  'overflow-hidden text-white bg-[#f4f4f4] ' +
+  'bg-[image:linear-gradient(135deg,#192a56_0%,#37497a_65%,#55689e_100%)] ' +
+  'shadow-[0_14px_30px_-10px_#192a5673,inset_0_1px_0_#ffffff80,inset_0_-10px_18px_-10px_#ffffff24] '
 
   // glassmorphism putih
 // const glass2 =
@@ -49,19 +46,18 @@ const base =
 const glass2 =
   'overflow-hidden text-navy bg-[#f4f4f4] ' +
   'bg-[image:linear-gradient(135deg,#f4f4f4_0%,#E5E9F5_25%,#C9D0EE_100%)] ' +
-  'shadow-[0_14px_30px_-12px_#4664a06b,inset_0_1px_0_#fffffff2,inset_0_-8px_14px_-8px_#96b9e640] ' +
+  // 'shadow-[0_14px_30px_-12px_#4664a06b,inset_0_1px_0_#fffffff2,inset_0_-8px_14px_-8px_#96b9e640] ' +
   'hover:shadow-none ' +
   'hover:brightness-110'
 
-// glassmorphism biru muda
+// glassmorphism secondary
 const glass3 =
-  'text-[#355093] backdrop-blur-md ' +
-  'bg-navy3 ' +
+  'text-navy ' +
+  'bg-[image:linear-gradient(135deg,#f4f4f4_0%,#E5E9F5_75%,#D9DDEE_100%)] ' +
   // 'bg-[image:linear-gradient(180deg,rgba(214,226,252,0.98)_0%,rgba(198,212,247,0.88)_100%)] ' +
-  'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.35),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
+  'shadow-[0_14px_30px_-10px_#192a5673,inset_0_1px_0_#ffffff80,inset_0_-10px_18px_-10px_#ffffff24] ' +
   // 'hover:shadow-[0_0_12px_5px_rgba(122,176,220,0.28),0_0_30px_12px_rgba(122,176,220,0.14),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
-  'hover:shadow-none ' +
-  'hover:brightness-102'
+  'hover:shadow-none '
 
 const variants: Record<Variant, string> = {
   primary: 'btn-primary-bg text-white hover:brightness-140', // dgn gradient + outline
@@ -74,10 +70,10 @@ const variants: Record<Variant, string> = {
 // warna outline bawaan tiap variant glass (ubah di sini, atau timpa lewat prop `sudut`)
 const SUDUT_BAWAAN: Partial<Record<Variant, Sudut>> = {
   glass1: {
-    kiriAtas: '#bdc4d7',
-    kananAtas: '#7480A8',
-    kananBawah: '#bdc4d7',
-    kiriBawah: '#4F5D8C'
+    kiriAtas: '#4E5C8D',
+    kananAtas: '#4E5C8D',
+    kananBawah: '#192a56',
+    kiriBawah: '#77809e'
   },
   glass2: {
     kiriAtas: '#d7dbed',
@@ -86,10 +82,10 @@ const SUDUT_BAWAAN: Partial<Record<Variant, Sudut>> = {
     kiriBawah: '#CCDAE5'
   },
   glass3: {
-    kiriAtas: '#FFFFFF',
-    kananAtas: '#E6EEFF',
-    kananBawah: '#FFFFFF',
-    kiriBawah: '#E6EEFF'
+    kiriAtas: '#192a56',
+    kananAtas: '#4E5C8D',
+    kananBawah: '#192a56',
+    kiriBawah: '#5c627a'
   }
 }
 

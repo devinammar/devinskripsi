@@ -24,7 +24,7 @@ const base =
 // glassmorphism navy: kotak kaca biru tua, kilau di kiri atas, bayangan biru lembut
 const glass1 =
   'overflow-hidden text-white backdrop-blur-lg backdrop-saturate-150 ' +
-  'bg-[image:radial-gradient(120%_90%_at_8%_0%,rgba(255,255,255,0.30),transparent_55%),linear-gradient(135deg,rgba(25,42,86,0.64)_0%,rgba(38,62,132,0.78)_55%,rgba(30,52,116,0.84)_100%)] ' +
+  'bg-[image:linear-gradient(135deg,#192a56_0%,#37497a_35%,#55689e_100%)] ' +
   'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.83),inset_0_1px_0_rgba(255,255,255,0.85)] ' +
   'hover:shadow-none '
 
@@ -40,7 +40,7 @@ const glass1 =
 const glass2 =
   'overflow-hidden text-navy bg-[#f4f4f4] ' +
   'bg-[image:linear-gradient(135deg,#f4f4f4_0%,#E5E9F5_25%,#C9D0EE_100%)] ' +
-  'shadow-[0_10px_22px_-8px_#4664a073,inset_0_1px_0_#fffffff2] ' +
+  // 'shadow-[0_10px_22px_-8px_#4664a073,inset_0_1px_0_#fffffff2] ' +
   'hover:brightness-110'
 
 const variants: Record<Variant, string> = {
@@ -53,10 +53,10 @@ const variants: Record<Variant, string> = {
 // warna outline bawaan tiap variant glass (ubah di sini, atau timpa lewat prop `sudut`)
 const SUDUT_BAWAAN: Partial<Record<Variant, Sudut>> = {
   glass1: {
-    kiriAtas: '#bdc4d7',
-    kananAtas: '#7480A8',
-    kananBawah: '#bdc4d7',
-    kiriBawah: '#4F5D8C'
+    kiriAtas: '#4E5C8D',
+    kananAtas: '#4E5C8D',
+    kananBawah: '#192a56',
+    kiriBawah: '#77809e'
   },
   glass2: {
     kiriAtas: '#d7dbed',

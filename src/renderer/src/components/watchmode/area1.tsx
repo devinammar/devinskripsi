@@ -74,7 +74,6 @@ export function Area1() {
               variant="glass1"
               tebal={2}
               onClick={handleStart}
-              className="bg-[image:radial-gradient(120%_90%_at_8%_0%,rgba(255,255,255,0.40),transparent_55%),linear-gradient(135deg,rgba(25,42,86,0.74)_0%,rgba(38,62,132,0.88)_55%,rgba(30,52,116,0.94)_100%)]!"
             >
               Mulai Mode Pengawasan
             </Button1>
@@ -89,7 +88,7 @@ export function Area1() {
           </Button1>
         ) : (
           <Button2 variant="glass" tebal={3} onClick={() => navigate('/')}>
-            Kembali ke beranda
+            Kembali ke Beranda
           </Button2>
         )}
 

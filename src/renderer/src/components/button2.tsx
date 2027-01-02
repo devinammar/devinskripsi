@@ -23,10 +23,10 @@ const base =
 
 // glassmorphism biru muda: kaca tembus pandang, bayangan biru lembut
 const glass =
-  'font-medium text-[#405ca3] backdrop-blur-md ' +
-  'bg-navy3 ' +
+  'font-medium text-navy backdrop-blur-md ' +
+  'bg-[image:linear-gradient(135deg,#f4f4f4_0%,#E5E9F5_85%,#D9DDEE_100%)] ' +
   // 'bg-[image:linear-gradient(180deg,rgba(214,226,252,0.98)_0%,rgba(198,212,247,0.88)_100%)] ' 
-  'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.33),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
+  'shadow-[0_10px_24px_-10px_rgba(60,90,170,0.43),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
   // 'hover:shadow-[0_0_12px_5px_rgba(122,176,220,0.28),0_0_30px_12px_rgba(122,176,220,0.14),inset_0_1px_0_rgba(255,255,255,0.75)] ' +
   'hover:shadow-none ' +
   'hover:brightness-102'
@@ -40,10 +40,10 @@ const variants: Record<Variant, string> = {
 // warna outline bawaan variant glass (ubah di sini, atau timpa lewat prop `sudut`)
 const SUDUT_BAWAAN: Partial<Record<Variant, Sudut>> = {
   glass: {
-    kiriAtas: '#FDFBFE',
-    kananAtas: '#E0E6FC',
-    kananBawah: '#F6F7FC',
-    kiriBawah: '#E0E8FF'
+    kiriAtas: '#192a56',
+    kananAtas: '#4E5C8D',
+    kananBawah: '#192a56',
+    kiriBawah: '#5c627a'
   }
 }
 

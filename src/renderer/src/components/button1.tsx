@@ -47,9 +47,9 @@ const base =
 
 // ini versi yg lebih transparan
 const glass2 =
-  'overflow-hidden text-[#233972] backdrop-blur-lg backdrop-saturate-150 ' +
-  'bg-[image:radial-gradient(120%_90%_at_10%_0%,rgba(255,255,255,0.8),transparent_55%),linear-gradient(135deg,rgba(255,255,255,0.75)_0%,rgba(232,239,249,0.85)_55%,rgba(220,231,246,0.78)_100%)] ' +
-  'shadow-[0_14px_30px_-12px_rgba(70,100,160,0.42),inset_0_1px_0_rgba(255,255,255,0.95),inset_0_-8px_14px_-8px_rgba(150,185,230,0.25)] ' +
+  'overflow-hidden text-navy bg-[#f4f4f4] ' +
+  'bg-[image:linear-gradient(135deg,#f4f4f4_0%,#E5E9F5_25%,#C9D0EE_100%)] ' +
+  'shadow-[0_14px_30px_-12px_#4664a06b,inset_0_1px_0_#fffffff2,inset_0_-8px_14px_-8px_#96b9e640] ' +
   'hover:shadow-none ' +
   'hover:brightness-110'
 
@@ -80,7 +80,7 @@ const SUDUT_BAWAAN: Partial<Record<Variant, Sudut>> = {
     kiriBawah: '#4F5D8C'
   },
   glass2: {
-    kiriAtas: '#FFFFFF',
+    kiriAtas: '#d7dbed',
     kananAtas: '#C4D7E6',
     kananBawah: '#F7FAFF',
     kiriBawah: '#CCDAE5'
